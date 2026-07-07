@@ -6,7 +6,7 @@ A Python console application that analyzes historical weather data stored in CSV
 
 ## 📖 Overview
 
-This project processes weather datasets to extract meaningful information such as yearly temperature extremes and monthly weather statistics.
+This project processes weather datasets to extract meaningful information such as yearly temperature extremes and day wisse weather statistics.
 
 It demonstrates file handling, data processing, exception handling, and Python programming fundamentals.
 
@@ -18,7 +18,7 @@ It demonstrates file handling, data processing, exception handling, and Python p
 - 🌡️ Finds the highest temperature of a selected year
 - ❄️ Finds the lowest temperature of a selected year
 - 📅 Displays the dates of highest and lowest temperatures
-- 📊 Calculates monthly average:
+- 📊 Calculates daily average:
   - Maximum Temperature
   - Minimum Temperature
   - Humidity
@@ -52,7 +52,7 @@ Weather-Data-Analysis-System/
 │   └── Dubai_weather_2016_Sep.txt
 │
 ├── README.md
-└── screenshots
+└── screenshots/
 └── .gitignore
 
 ```
